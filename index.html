@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Task Manager</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <h1>Task Manager</h1>
+    
+    <!-- Add Task Form -->
+    <div class="task-input">
+      <input type="text" id="taskInput" placeholder="Enter a new task">
+      <button id="addBtn">Add Task</button>
+    </div>
+    
+    <!-- Progress Tracker -->
+    <div class="progress">
+      <div id="progressBar"></div>
+    </div>
+    <p id="progressText">0% Completed</p>
+
+    <!-- Task List -->
+    <ul id="taskList"></ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
